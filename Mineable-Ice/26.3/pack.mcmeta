@@ -1,0 +1,32 @@
+{
+  "pack": {
+    "pack_format": 6,
+    "description": [
+      {
+        "text": "\"Mine Ice Without Silk Touch\" (mine_ice_without_silk_touch)"
+      },
+      "\n\n",
+      {
+        "text": "Version"
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "1.0.0",
+        "color": "#55ff55"
+      },
+      "\n",
+      {
+        "text": "by"
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "Jodek",
+        "color": "#ffff55"
+      }
+    ]
+  }
+}

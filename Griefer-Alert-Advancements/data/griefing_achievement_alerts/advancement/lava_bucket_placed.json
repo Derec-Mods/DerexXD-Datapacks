@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "lava_bucket_placed_0": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:lava_bucket"
+          ]
+        }
+      }
+    }
+  },
+  "parent": "griefing_achievement_alerts:obtained_water_bucket"
+}
