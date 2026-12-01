@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bone"
+    },
+    "title": "Heartless",
+    "description": "Defeated a faithful companion",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "minecraft:story/lava_bucket",
+  "criteria": {
+    "killed_wolf": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:wolf"
+        }
+      }
+    },
+    "killed_cat": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:cat"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "killed_wolf",
+      "killed_cat"
+    ]
+  ]
+}

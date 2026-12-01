@@ -1,7 +1,9 @@
 {
   "pack": {
     "pack_format": 48,
-    "supported_formats": [41, 61],
+    "supported_formats": [41, 121],
+    "min_format": [41, 0],
+    "max_format": [121, 0],
     "description": "Send alerts disguised as advancements when players obtain griefing items"
   }
 }
