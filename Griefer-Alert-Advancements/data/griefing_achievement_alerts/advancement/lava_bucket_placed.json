@@ -1,13 +1,29 @@
 {
+  "display": {
+    "icon": {
+      "id": "minecraft:lava_bucket"
+    },
+    "title": "Floor is Lava",
+    "description": "Placed a Lava Bucket",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
   "criteria": {
     "lava_bucket_placed_0": {
-      "trigger": "minecraft:consume_item",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
-        "item": {
-          "items": [
-            "minecraft:lava_bucket"
-          ]
-        }
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "minecraft:lava_bucket"
+              ]
+            }
+          }
+        ]
       }
     }
   },
