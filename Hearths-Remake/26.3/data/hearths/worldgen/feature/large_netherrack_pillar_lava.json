@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:overlay",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:vegetation_patch",
+        "surface": "floor",
+        "depth": 2,
+        "vertical_range": 3,
+        "extra_bottom_block_chance": 0,
+        "extra_edge_column_chance": 1,
+        "vegetation_chance": 1,
+        "xz_radius": {
+          "type": "minecraft:biased_to_bottom",
+          "min_inclusive": 0,
+          "max_inclusive": 1
+        },
+        "replaceable": "#minecraft:base_stone_nether",
+        "ground_state": {
+          "id": "minecraft:grass_block"
+        },
+        "vegetation_feature": {
+          "feature": {
+            "type": "minecraft:simple_block",
+            "to_place": {
+              "id": "minecraft:netherrack"
+            }
+          },
+          "placement": []
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:count",
+          "count": 64
+        },
+        {
+          "type": "minecraft:offset",
+          "x": {
+            "type": "minecraft:trapezoid",
+            "min": -1,
+            "max": 1,
+            "plateau": 0
+          },
+          "y": {
+            "type": "minecraft:trapezoid",
+            "min": -10,
+            "max": 10,
+            "plateau": 0
+          },
+          "z": {
+            "type": "minecraft:trapezoid",
+            "min": -1,
+            "max": 1,
+            "plateau": 0
+          }
+        }
+      ]
+    }
+  ]
+}

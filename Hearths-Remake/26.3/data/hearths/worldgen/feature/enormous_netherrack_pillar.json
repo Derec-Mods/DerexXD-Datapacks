@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:overlay",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:vegetation_patch",
+        "surface": "floor",
+        "depth": 2,
+        "vertical_range": 3,
+        "extra_bottom_block_chance": 0,
+        "extra_edge_column_chance": 1,
+        "vegetation_chance": 1,
+        "xz_radius": {
+          "type": "minecraft:biased_to_bottom",
+          "min_inclusive": 0,
+          "max_inclusive": 1
+        },
+        "replaceable": "#minecraft:base_stone_nether",
+        "ground_state": {
+          "id": "minecraft:netherrack"
+        },
+        "vegetation_feature": {
+          "feature": {
+            "type": "minecraft:block_column",
+            "direction": "up",
+            "allowed_placement": {
+              "type": "minecraft:true"
+            },
+            "prioritize_tip": false,
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:uniform",
+                  "min_inclusive": 2,
+                  "max_inclusive": 4
+                },
+                "provider": {
+                  "id": "minecraft:netherrack"
+                }
+              }
+            ]
+          },
+          "placement": []
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:count",
+          "count": 128
+        },
+        {
+          "type": "minecraft:offset",
+          "x": {
+            "type": "minecraft:trapezoid",
+            "min": -2,
+            "max": 2,
+            "plateau": 0
+          },
+          "y": {
+            "type": "minecraft:trapezoid",
+            "min": -16,
+            "max": 16,
+            "plateau": 0
+          },
+          "z": {
+            "type": "minecraft:trapezoid",
+            "min": -2,
+            "max": 2,
+            "plateau": 0
+          }
+        }
+      ]
+    }
+  ]
+}

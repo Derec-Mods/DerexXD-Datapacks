@@ -1,0 +1,115 @@
+{
+  "feature": {
+    "type": "minecraft:random_selector",
+    "features": [
+      {
+        "chance": 0.25,
+        "feature": {
+          "feature": {
+            "type": "minecraft:block_column",
+            "direction": "north",
+            "allowed_placement": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            "prioritize_tip": false,
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:biased_to_bottom",
+                  "min_inclusive": 3,
+                  "max_inclusive": 6
+                },
+                "provider": {
+                  "id": "minecraft:crimson_stem",
+                  "properties": {
+                    "axis": "z"
+                  }
+                }
+              }
+            ]
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.25,
+        "feature": {
+          "feature": {
+            "type": "minecraft:block_column",
+            "direction": "west",
+            "allowed_placement": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            "prioritize_tip": false,
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:biased_to_bottom",
+                  "min_inclusive": 3,
+                  "max_inclusive": 6
+                },
+                "provider": {
+                  "id": "minecraft:crimson_stem",
+                  "properties": {
+                    "axis": "x"
+                  }
+                }
+              }
+            ]
+          },
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "up",
+        "allowed_placement": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air"
+        },
+        "prioritize_tip": false,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:biased_to_bottom",
+              "min_inclusive": 1,
+              "max_inclusive": 5
+            },
+            "provider": {
+              "id": "minecraft:crimson_stem",
+              "properties": {
+                "axis": "y"
+              }
+            }
+          }
+        ]
+      },
+      "placement": []
+    }
+  },
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 1
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_block_tag",
+        "tag": "minecraft:nylium",
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  ]
+}

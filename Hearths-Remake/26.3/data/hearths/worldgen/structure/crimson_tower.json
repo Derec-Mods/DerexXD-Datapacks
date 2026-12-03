@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "minecraft:crimson_forest",
+  "step": "local_modifications",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "minecraft:blaze",
+          "weight": 3,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "minecraft:piglin",
+          "weight": 10,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 5
+          }
+        },
+        {
+          "type": "minecraft:magma_cube",
+          "weight": 3,
+          "count": 4
+        }
+      ]
+    }
+  },
+  "terrain_adaptation": "none",
+  "start_pool": "hearths:crimson_tower/base/bottom",
+  "size": 6,
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": 12
+    },
+    "max_inclusive": {
+      "absolute": 24
+    }
+  },
+  "max_distance_from_center": 128,
+  "use_expansion_hack": false
+}
