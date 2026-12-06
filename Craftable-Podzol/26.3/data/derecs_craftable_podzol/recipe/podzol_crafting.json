@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "derecs_craftable_podzol",
+  "key": {
+    "D": "minecraft:dirt",
+    "L": "minecraft:leaf_litter"
+  },
+  "pattern": [
+    "DL",
+    "LD"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:podzol"
+  }
+}
