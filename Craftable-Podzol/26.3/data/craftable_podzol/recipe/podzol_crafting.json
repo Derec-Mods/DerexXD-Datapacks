@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "building",
-  "group": "DerexXD_craftable_podzol",
+  "group": "craftable_podzol",
   "key": {
     "D": "minecraft:dirt",
     "L": "minecraft:leaf_litter"
