@@ -1,0 +1,19 @@
+{
+  "group": "derecs_craftable_podzol",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:sand"
+    },
+    {
+      "item": "minecraft:spruce_leaves"
+    }
+  ],
+  "result": {
+    "item": "minecraft:podzol",
+    "count": 2
+  }
+}
